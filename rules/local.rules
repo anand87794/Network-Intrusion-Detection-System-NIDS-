@@ -1,0 +1,3 @@
+alert http any any -> any any (msg:"Test rule triggered - test123 detected"; content:"test123"; sid:1000001; rev:1;)
+drop tcp any any -> any 22 (msg:"Drop SSH brute force"; flags:S; sid:1000005; rev:1;)
+
